@@ -1,0 +1,26 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(rgb(37, 193, 245),yellow,rgb(240, 51, 96));
+    background-repeat: no-repeat;
+    color:darkblue;
+
+}
+.container{
+    max-width:600px;
+    margin: 80px,auto;
+    padding: 30px; border-radius: 20px;
+    box-shadow: 10px 10px 25px black;
+    /* transform: rotateX(180deg); */
+}
+h1{
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: underline overline;
+    text-shadow: 10px 10px 35px black ;
+}
+ul{
+    text-indent: 40px;
+
+}
